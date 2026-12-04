@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-26",
+  "generated": "2026-12-04",
   "families": [
     {
       "id": "sporting-grotesque",
@@ -1479,6 +1479,244 @@
           "style": "Regular",
           "weight": 400,
           "italic": false,
+          "variable": false
+        }
+      ]
+    },
+    {
+      "id": "helix-mono",
+      "family": "Helix Mono",
+      "foundry": "HelixDB",
+      "source": "indie",
+      "sourceLabel": "HelixDB",
+      "designers": [
+        "HelixDB",
+        "JetBrains"
+      ],
+      "category": "Monospace",
+      "license": "SIL OFL 1.1",
+      "description": "A monospace typeface for code, data and interfaces by HelixDB, refining JetBrains Mono NL with custom glyph edits across six weights.",
+      "homepage": "https://helixdb.github.io/helix-mono/",
+      "repoUrl": "https://github.com/HelixDB/helix-mono",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic",
+        "greek",
+        "vietnamese"
+      ],
+      "variable": false,
+      "axes": [],
+      "styles": [
+        "ExtraLight",
+        "ExtraLightItalic",
+        "Light",
+        "LightItalic",
+        "Regular",
+        "Italic",
+        "Medium",
+        "MediumItalic",
+        "SemiBold",
+        "SemiBoldItalic",
+        "Bold",
+        "BoldItalic"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-Regular.ttf",
+      "files": [
+        {
+          "filename": "HelixMono-ExtraLight.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-ExtraLight.ttf",
+          "style": "ExtraLight",
+          "weight": 200,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-ExtraLightItalic.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-ExtraLightItalic.ttf",
+          "style": "ExtraLightItalic",
+          "weight": 200,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-Light.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-Light.ttf",
+          "style": "Light",
+          "weight": 300,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-LightItalic.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-LightItalic.ttf",
+          "style": "LightItalic",
+          "weight": 300,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-Regular.ttf",
+          "style": "Regular",
+          "weight": 400,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-Italic.ttf",
+          "style": "Italic",
+          "weight": 400,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-Medium.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-Medium.ttf",
+          "style": "Medium",
+          "weight": 500,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-MediumItalic.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-MediumItalic.ttf",
+          "style": "MediumItalic",
+          "weight": 500,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-SemiBold.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-SemiBold.ttf",
+          "style": "SemiBold",
+          "weight": 600,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-SemiBoldItalic.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-SemiBoldItalic.ttf",
+          "style": "SemiBoldItalic",
+          "weight": 600,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-Bold.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-Bold.ttf",
+          "style": "Bold",
+          "weight": 700,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "HelixMono-BoldItalic.ttf",
+          "url": "https://raw.githubusercontent.com/HelixDB/helix-mono/main/fonts/ttf/HelixMono-BoldItalic.ttf",
+          "style": "BoldItalic",
+          "weight": 700,
+          "italic": true,
+          "variable": false
+        }
+      ]
+    },
+    {
+      "id": "intel-one-mono",
+      "family": "Intel One Mono",
+      "foundry": "Intel",
+      "source": "indie",
+      "sourceLabel": "Intel",
+      "designers": [
+        "Frere-Jones Type",
+        "Intel Brand Team",
+        "VMLY&R"
+      ],
+      "category": "Monospace",
+      "license": "SIL OFL 1.1",
+      "description": "An expressive monospaced coding typeface designed with Frere-Jones Type and low-vision developers for maximum clarity and reduced eyestrain.",
+      "homepage": "https://github.com/intel/intel-one-mono",
+      "repoUrl": "https://github.com/intel/intel-one-mono",
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ],
+      "variable": false,
+      "axes": [],
+      "styles": [
+        "Light",
+        "LightItalic",
+        "Regular",
+        "Italic",
+        "Medium",
+        "MediumItalic",
+        "Bold",
+        "BoldItalic"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-Regular.ttf",
+      "files": [
+        {
+          "filename": "IntelOneMono-Light.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-Light.ttf",
+          "style": "Light",
+          "weight": 300,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-LightItalic.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-LightItalic.ttf",
+          "style": "LightItalic",
+          "weight": 300,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-Regular.ttf",
+          "style": "Regular",
+          "weight": 400,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-Italic.ttf",
+          "style": "Italic",
+          "weight": 400,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-Medium.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-Medium.ttf",
+          "style": "Medium",
+          "weight": 500,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-MediumItalic.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-MediumItalic.ttf",
+          "style": "MediumItalic",
+          "weight": 500,
+          "italic": true,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-Bold.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-Bold.ttf",
+          "style": "Bold",
+          "weight": 700,
+          "italic": false,
+          "variable": false
+        },
+        {
+          "filename": "IntelOneMono-BoldItalic.ttf",
+          "url": "https://raw.githubusercontent.com/intel/intel-one-mono/main/fonts/intel-one-mono-ttf/IntelOneMono-BoldItalic.ttf",
+          "style": "BoldItalic",
+          "weight": 700,
+          "italic": true,
           "variable": false
         }
       ]
