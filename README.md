@@ -12,7 +12,7 @@ Browse open-source type catalogs (Google Fonts and curated open-source foundries
 
 Omatype brings an **Adobe Fonts-style discovery experience** to Linux and Omarchy — no zip files, no manual extracting:
 
-- **Google Fonts (1,740+ families)** indexed live with 24-hour local caching, plus **23 curated indie open-source typefaces** from **Velvetyne Type Foundry**, **Indestructible Type**, **The League of Moveable Type**, **Vercel (Geist)**, **GitHub Next (Monaspace)**, **Nerd Fonts**, and independent designers.
+- **Google Fonts (1,740+ families)** indexed live with 24-hour local caching, plus **25 curated indie open-source typefaces** from **Velvetyne Type Foundry**, **Indestructible Type**, **The League of Moveable Type**, **Vercel (Geist)**, **GitHub Next (Monaspace)**, **Nerd Fonts**, and independent designers.
 - **Instant live previews** — streams tiny 3–12 KB subsetted TrueType previews on demand and caches them in `~/.cache/omatype/previews/` so scrolling through thousands of typefaces stays fast and responsive.
 - **Type-first browsing** — custom editable sample text with typographic presets (*Editorial*, *Pangram*, *Figures*, *Alphabet*, *Paragraph*), adjustable preview size, grid or full-width rows, and filters for category, variable fonts, writing systems and sort order. Tabs that do not fit beside the detail panel fold behind a **…** button.
 - **Designer attribution & provenance** — every detail view credits the type designer(s), foundry/source, license (SIL OFL 1.1 / Apache 2.0), variable axes, scripts, and links to the upstream specimen and repository.
